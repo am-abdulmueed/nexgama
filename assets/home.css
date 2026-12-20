@@ -1,0 +1,253 @@
+/* Feurstagram home page: the brand tokens (tokens.css), laid out like the sibling sites. */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: var(--brand-ink);
+    color: var(--brand-paper);
+    font-family: "Google Sans Flex", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-variation-settings: 'ROND' 0;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+a { color: inherit; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid var(--brand-paper); outline-offset: 4px; }
+::selection { background: var(--brand-paper); color: var(--brand-ink); }
+
+h1, h2, h3, .h1-sub, .btn, .status-badge { font-variation-settings: 'ROND' 100; }
+
+/* Background: two large symbols, the logo's motif, lit from the top left. */
+.bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bg svg { position: absolute; filter: drop-shadow(0 24px 60px rgba(0, 0, 0, .6)); }
+.bg .one { width: 64vmax; height: 64vmax; left: -22vmax; top: 44vh; }
+.bg .two { width: 44vmax; height: 44vmax; right: -16vmax; top: -16vmax; }
+.bg path { fill: url(#bg-shape); }
+
+.container { max-width: 1120px; margin-inline: auto; padding-inline: 24px; }
+
+/* Hero: centred, as on Messenfeur's site. */
+.hero {
+    max-width: 920px;
+    padding-block: clamp(64px, 10vw, 120px) clamp(48px, 7vw, 88px);
+    text-align: center;
+}
+.hero h1 { margin: 0 0 16px; }
+.hero-logo {
+    display: block;
+    width: min(100%, 620px);
+    height: auto;
+    margin: 0 auto 20px;
+}
+.h1-sub {
+    display: block;
+    font-size: clamp(1.5rem, 3.6vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    text-wrap: balance;
+}
+.tagline {
+    margin: 0 auto 32px;
+    max-width: 44ch;
+    font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+    color: var(--brand-secondary);
+    text-wrap: balance;
+}
+
+/* Error pages (404, 408, 504): the hero, led by the status code. */
+.error-hero .hero-logo { width: min(100%, 300px); margin-bottom: 24px; }
+.error-code {
+    margin: 0 0 12px;
+    font-size: clamp(4.5rem, 16vw, 8rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    font-variation-settings: 'ROND' 100;
+    color: var(--brand-surface);
+}
+@supports (-webkit-text-stroke: 2px currentColor) {
+    .error-code { color: transparent; -webkit-text-stroke: 3px var(--brand-line); }
+}
+
+/* Buttons: pills, the primary one in paper. */
+.button-group, .download-controls, .community {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+.button-group { margin-bottom: 12px; }
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 10px 24px;
+    background: var(--brand-surface);
+    border: 2px solid var(--brand-line);
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: left;
+    text-decoration: none;
+    transition: transform .2s cubic-bezier(.2, 0, 0, 1), background-color .2s;
+}
+.btn:hover { transform: translateY(-2px); background: var(--brand-hover); }
+.btn-primary { background: var(--brand-paper); color: var(--brand-ink); border-color: var(--brand-paper); }
+.btn-primary:hover { background: var(--brand-secondary); border-color: var(--brand-secondary); }
+/* The main Download button: bigger and thicker than the other pills. */
+.download-controls .btn-primary {
+    min-height: 72px;
+    padding: 16px 36px;
+    gap: 16px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    border-width: 3px;
+    box-shadow: 0 14px 34px rgba(247, 247, 247, .16);
+}
+.download-controls .btn-primary svg { width: 28px; height: 28px; }
+.download-controls .btn-primary .btn-meta { font-size: .85rem; opacity: .7; }
+.btn-disabled { opacity: .5; pointer-events: none; }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn-text { display: grid; line-height: 1.25; }
+.btn-meta { font-size: .75rem; font-weight: 450; opacity: .75; }
+
+/* Community buttons: the same pill, with the service's colour only on its icon. */
+.btn-community svg {
+    box-sizing: content-box;
+    width: 18px;
+    height: 18px;
+    padding: 7px;
+    border-radius: 10px;
+    color: #fff;
+}
+.btn-github svg { background: #fff; color: #24292f; }
+.btn-instagram svg { background: linear-gradient(45deg, #FEDA75, #FA7E1E 25%, #D62976 55%, #962FBF 80%, #4F5BD5); }
+
+.contact-line, .developed-by, footer {
+    font-size: .9rem;
+    color: var(--brand-muted);
+}
+
+.quick-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: 28px auto 12px; max-width: 760px; }
+.quick-links a, .contact-line a, .developed-by a, footer a { color: var(--brand-secondary); }
+.quick-links a { text-decoration: none; }
+.quick-links a:hover { text-decoration: underline; }
+.quick-links a:hover, .contact-line a:hover, .developed-by a:hover, footer a:hover { color: var(--brand-paper); }
+.community { margin: 24px 0 8px; }
+
+
+/* Showcase: swipeable phone screenshots. */
+.showcase-wide { margin: 0 0 20px; }
+.showcase-wide img {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+    background: var(--brand-surface);
+    border-radius: 28px; border: 2px solid var(--brand-line);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, .5);
+}
+.showcase {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 8px 24px 28px;
+    margin-inline: -24px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 24px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--brand-line) transparent;
+    -webkit-overflow-scrolling: touch;
+}
+.showcase:focus-visible { outline: 3px solid var(--brand-paper); outline-offset: -3px; border-radius: 28px; }
+.showcase figure { flex: 0 0 auto; width: clamp(190px, 52vw, 248px); margin: 0; scroll-snap-align: start; }
+.showcase img {
+    display: block; width: 100%; height: auto;
+    background: var(--brand-surface);
+    border-radius: 28px; border: 6px solid var(--brand-hover); outline: 2px solid var(--brand-line);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, .5);
+    transition: transform .2s cubic-bezier(.2, 0, 0, 1);
+}
+.showcase figure:hover img { transform: translateY(-4px); }
+.showcase figcaption { margin-top: 12px; text-align: center; font-size: .85rem; color: var(--brand-muted); }
+
+/* Sections and cards. */
+.features, .info-section { padding-block: 0 88px; }
+.section-header { margin-bottom: 24px; }
+.section-header h2 {
+    margin: 0 0 8px;
+    max-width: 26ch;
+    font-size: clamp(1.9rem, 4.6vw, 2.9rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+.section-header p { margin: 0; max-width: 64ch; color: var(--brand-secondary); }
+.timer-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 260px); gap: 32px; align-items: start; }
+.timer-feature p { margin: 0 0 16px; max-width: 62ch; color: var(--brand-secondary); }
+.timer-feature img {
+    display: block; width: 100%; height: auto;
+    border-radius: 28px; border: 6px solid var(--brand-hover); outline: 2px solid var(--brand-line);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, .5);
+}
+.features-grid, .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 20px;
+}
+.feature-card {
+    background: var(--brand-surface);
+    border: 2px solid var(--brand-line);
+    border-radius: 28px;
+    padding: 24px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, .35);
+}
+.feature-card { min-width: 0; padding: clamp(18px, 4.5vw, 24px); border-radius: clamp(22px, 6vw, 28px); overflow-wrap: anywhere; }
+.feature-card h3 { margin: 0 0 6px; font-size: 1.2rem; font-weight: 650; line-height: 1.3; }
+.feature-card p { margin: 0; color: var(--brand-secondary); font-size: .95rem; }
+.guide-card { display: block; text-decoration: none; transition: transform .2s cubic-bezier(.2, 0, 0, 1), background-color .2s; }
+.guide-card:hover { transform: translateY(-2px); background: var(--brand-hover); }
+.feature-icon { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; border-radius: 50%; background: var(--brand-hover); font-weight: 700; }
+.status-badge {
+    display: inline-block; margin-bottom: 12px; padding: 2px 12px;
+    border: 2px solid var(--brand-line); border-radius: 999px;
+    color: var(--brand-secondary); font-size: .8rem; font-weight: 600;
+}
+.status-badge.enabled { background: var(--brand-paper); border-color: var(--brand-paper); color: var(--brand-ink); }
+
+footer { padding: 40px 24px 64px; text-align: center; }
+
+@media (max-width: 640px) {
+    .container { padding-inline: 18px; }
+    .hero { padding-block: 56px 48px; }
+    .button-group, .download-controls { flex-direction: column; align-items: stretch; }
+    .button-group { max-width: 420px; margin-inline: auto; }
+    .download-controls .btn-primary { min-height: 76px; justify-content: center; font-size: 1.2rem; }
+    .btn { width: 100%; justify-content: center; }
+    .btn-community { width: auto; }
+    .community { flex-direction: column; align-items: stretch; max-width: 420px; margin-inline: auto; }
+    .community .btn { width: 100%; justify-content: flex-start; }
+    .timer-feature { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .showcase { margin-inline: -18px; padding-inline: 18px; scroll-padding-inline: 18px; }
+    .timer-feature img { max-width: 240px; }
+    .features, .info-section { padding-bottom: 56px; }
+}
+
+@media (min-width: 641px) and (max-width: 899px) {
+    .features-grid, .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .features-grid > :last-child:nth-child(odd), .info-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 360px) {
+    .container { padding-inline: 14px; }
+    .download-controls .btn-primary { padding-inline: 20px; font-size: 1.1rem; }
+    .showcase { margin-inline: -14px; padding-inline: 14px; scroll-padding-inline: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn, .guide-card, .showcase img { transition: none; }
+    .btn:hover, .guide-card:hover, .showcase figure:hover img { transform: none; }
+}
