@@ -17,11 +17,6 @@ NexGama unlocks **2,000+ worlds** in one sleek interface. Play online, or keep g
 </div>
 
 ---
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/IMAGES/Galary.jpeg" width="820" alt="NexGama running on multiple phones" />
-</div>
-
 ## 📖 About
 
 **NexGama** is a free Android gaming hub that brings **thousands of web-based games** into a single, distraction-free app. Every title is streamed and rendered inside a hardened, optimized **WebView**, so you can jump into a game instantly without downloads, installs, or waiting.
@@ -35,7 +30,7 @@ NexGama unlocks **2,000+ worlds** in one sleek interface. Play online, or keep g
 ## 🖼️ Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/IMAGES/Moke.png" width="820" alt="NexGama game library across many phones" />
+  <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/images/moke.jpg" width="820" alt="NexGama game library across many phones" />
 </div>
 
 ## ✨ Features
