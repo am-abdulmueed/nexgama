@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/brand/app-icon.svg" width="120" alt="NexGama logo" />
+<img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/brand/app-icon-256.png" width="120" alt="NexGama logo" />
 
 # NexGama
 
