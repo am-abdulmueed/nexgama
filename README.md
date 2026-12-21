@@ -52,7 +52,7 @@ NexGama unlocks **2,000+ worlds** in one sleek interface. Play online, or keep g
 NexGama ships with a curated set of **local artwork** used across onboarding and profile setup — no network round-trips, just instant, offline-safe visuals.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/img/top_featured_games.jpg" width="130" />
+  <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/images/top_featured_games.jpg" width="130" />
   <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/images/game_detail.jpg" width="130" />
   <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/images/search.jpg" width="130" />
   <img src="https://raw.githubusercontent.com/am-abdulmueed/nexgama/main/assets/images/search_Categories.jpg" width="130" />
